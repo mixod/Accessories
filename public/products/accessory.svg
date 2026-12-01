@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900">
+  <rect width="800" height="900" fill="#eee9e1"/>
+  <circle cx="640" cy="155" r="220" fill="#d8cbb8"/>
+  <circle cx="170" cy="760" r="260" fill="#e1d6c8"/>
+  <rect x="205" y="185" width="390" height="530" rx="190" fill="#c2aa8d"/>
+  <rect x="265" y="245" width="270" height="410" rx="130" fill="#f3eee7"/>
+  <circle cx="400" cy="410" r="96" fill="#b7956e"/>
+  <circle cx="400" cy="410" r="74" fill="#faf8f4"/>
+  <path d="M400 350v62l43 28" fill="none" stroke="#8c6b47" stroke-width="9" stroke-linecap="round"/>
+  <text x="400" y="780" text-anchor="middle" fill="#5f5143" font-family="Arial,sans-serif" font-size="26" letter-spacing="5">ACCESSORIES STORE</text>
+</svg>
