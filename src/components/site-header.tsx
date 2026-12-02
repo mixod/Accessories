@@ -8,7 +8,7 @@ export async function SiteHeader() {
   return (
     <div className="site-navigation">
       <div className="announcement">
-        <span>ACCESSORIES STORE</span>
+        <span>ACCESSORY STORE</span>
         <span className="announcement-divider" aria-hidden="true">—</span>
         <span>Complimentary delivery over ₹2,999</span>
       </div>

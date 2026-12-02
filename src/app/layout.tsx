@@ -6,7 +6,7 @@ const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const playfair = Playfair_Display({ variable: "--font-playfair", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Accessories Store | Everyday, elevated", template: "%s | Accessories Store" },
+  title: { default: "Accessory Store | Everyday, elevated", template: "%s | Accessory Store" },
   description: "Thoughtfully chosen watches, bags, jewelry and everyday accessories.",
 };
 

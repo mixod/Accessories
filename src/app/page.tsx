@@ -25,8 +25,8 @@ export default async function HomePage() {
           <div className="hero-note">Designed for your everyday, and everything after.</div>
         </div>
         <div className="hero-image">
-          <Image src="/products/accessory.svg" alt="Elegant accessories from Accessories Store" fill priority sizes="(max-width: 760px) 100vw, 52vw" />
-          <div className="image-caption"><span>ACCESSORIES STORE · THE EVERYDAY EDIT</span><strong>Made to be kept.</strong></div>
+          <Image src="/products/accessory.svg" alt="Elegant accessories from Accessory Store" fill priority sizes="(max-width: 760px) 100vw, 52vw" />
+          <div className="image-caption"><span>ACCESSORY STORE · THE EVERYDAY EDIT</span><strong>Made to be kept.</strong></div>
         </div>
       </section>
       <section className="section-wrap">

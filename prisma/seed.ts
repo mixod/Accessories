@@ -66,8 +66,8 @@ async function main() {
   const passwordHash = await bcrypt.hash(adminPassword, 12);
   await prisma.user.upsert({
     where: { email: adminEmail },
-    update: { name: "Accessories Store Admin", passwordHash, role: UserRole.ADMIN },
-    create: { name: "Accessories Store Admin", email: adminEmail, passwordHash, role: UserRole.ADMIN },
+    update: { name: "Accessory Store Admin", passwordHash, role: UserRole.ADMIN },
+    create: { name: "Accessory Store Admin", email: adminEmail, passwordHash, role: UserRole.ADMIN },
   });
   console.log("Seed complete: categories, sample products, and administrator are ready.");
 }

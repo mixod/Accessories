@@ -5,7 +5,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <BrandLogo />
       <p>Thoughtful details. Everyday icons.</p>
-      <small>© {new Date().getFullYear()} Accessories Store</small>
+      <small>© {new Date().getFullYear()} Accessory Store</small>
     </footer>
   );
 }

@@ -1,4 +1,4 @@
-# Accessories Store
+# Accessory Store
 
 A beginner-friendly full-stack accessories store built with Next.js App Router, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Zod, bcrypt, and iron-session. Next.js Route Handlers implement the backend; there is no separate Express server.
 
