@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
+import { Tags } from "lucide-react";
 
 type Category = { id: string; name: string; slug: string; description: string | null; _count: { products: number } };
 export function AdminCategoryManager({ categories }: { categories: Category[] }) {
@@ -19,12 +20,34 @@ export function AdminCategoryManager({ categories }: { categories: Category[] })
     form.reset(); router.refresh();
   }
   return <>
-    <form className="admin-form form-stack" onSubmit={submit}>
-      <h2>Add category</h2><label>Category name<input name="name" required minLength={2} /></label>
-      <label>Description <span className="muted">(optional)</span><input name="description" /></label>
-      {error && <p className="form-error" role="alert">{error}</p>}
-      <button className="button button-dark" disabled={busy}>{busy ? "Adding…" : "Add category"}</button>
-    </form>
-    <h2>All categories</h2><div className="table-wrap"><table><thead><tr><th>Name</th><th>Slug</th><th>Products</th></tr></thead><tbody>{categories.map((category) => <tr key={category.id}><td>{category.name}</td><td>{category.slug}</td><td>{category._count.products}</td></tr>)}</tbody></table></div>
+    <div className="admin-category-layout">
+      <form className="admin-form form-stack admin-category-form" onSubmit={submit}>
+        <div className="category-form-heading"><span className="category-form-icon"><Tags size={19} strokeWidth={1.5} aria-hidden="true" /></span><div><h3>Create a category</h3><p>Give shoppers an easy way to discover your products.</p></div></div>
+        <label>Category name<input name="name" required minLength={2} placeholder="e.g. Everyday essentials" /></label>
+        <label>Description <span className="muted">(optional)</span><input name="description" placeholder="A short introduction" /></label>
+        {error && <p className="form-error" role="alert">{error}</p>}
+        <button className="button button-dark" disabled={busy}>{busy ? "Adding…" : "Add category"} <span aria-hidden="true">→</span></button>
+      </form>
+      <section className="admin-category-list">
+        <div className="admin-category-list-heading"><div><h3>All categories</h3><p>Your store’s product collections</p></div><span>{categories.length}</span></div>
+        {categories.length ? (
+          <div className="table-wrap admin-table-wrap">
+            <table className="admin-table">
+              <thead><tr><th>Category</th><th>Products</th></tr></thead>
+              <tbody>
+                {categories.map((category) => (
+                  <tr key={category.id}>
+                    <td><div className="admin-category-name"><span><Tags size={17} strokeWidth={1.5} aria-hidden="true" /></span><div><strong>{category.name}</strong><small>/{category.slug}</small></div></div></td>
+                    <td><span className="category-product-count">{category._count.products} <small>{category._count.products === 1 ? "product" : "products"}</small></span></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <div className="admin-empty category-empty"><span className="admin-empty-icon"><Tags size={19} strokeWidth={1.5} aria-hidden="true" /></span><h3>No categories yet</h3><p>Create your first category to organize your products.</p></div>
+        )}
+      </section>
+    </div>
   </>;
 }
